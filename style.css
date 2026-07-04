@@ -1,0 +1,176 @@
+body{
+  margin:0;
+  background:#edf1f7;
+  font-family:Segoe UI;
+  display:flex;
+  justify-content:center;
+  padding-top:25px;
+}
+
+.app{
+  width:400px;
+  height:640px;
+  background:white;
+  border-radius:20px;
+  box-shadow:0 15px 35px rgba(0,0,0,.15);
+  position:relative;
+  overflow:hidden;
+}
+
+.header{
+  background:#5b7cff;
+  color:white;
+  padding:5px;
+  text-align: center;
+}
+
+.list{
+  list-style:none;
+  margin:0;
+  padding:15px;
+  height:460px;
+  overflow:auto;
+}
+
+.todo{
+  display:flex;
+  background:#f7f9ff;
+  margin-bottom:12px;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+
+.indicator{
+  width:6px;
+  background:#ff6b6b;
+}
+
+.content{
+  flex:1;
+  padding:12px;
+}
+
+.title{ font-size:15px; }
+.time{ font-size:12px; color:#666; }
+
+.actions{
+  display:flex;
+  gap:6px;
+  padding:10px;
+}
+
+.actions button{
+  border:none;
+  color:white;
+  padding:6px 8px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.done{ background:#2ecc71; }
+.delete{ background:#ff4d4d; }
+
+#fab{
+  position:absolute;
+  bottom:70px;
+  right:20px;
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  border:none;
+  background:#5b7cff;
+  color:white;
+  font-size:28px;
+  cursor:pointer;
+  box-shadow:0 8px 18px rgba(0,0,0,.25);
+}
+
+.modal{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.4);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.modal-box{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  width:280px;
+}
+
+.modal-box input{
+  width:100%;
+  margin:6px 0 12px;
+  padding:5px;
+}
+
+.modal-actions{
+  display:flex;
+  justify-content:flex-end;
+  gap:10px;
+}
+
+.btn{
+  border:none;
+  padding:10px 18px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:.25s;
+}
+
+.cancel-btn{
+  background:#5b7cff;
+  color:white;
+  box-shadow:0 4px 10px rgba(91,124,255,.3);
+}
+
+.cancel-btn:hover{
+  background:#4a6cf7;
+  transform:translateY(-1px);
+}
+
+.save-btn{
+  background:#5b7cff;
+  color:white;
+  box-shadow:0 4px 10px rgba(91,124,255,.3);
+}
+
+.save-btn:hover{
+  background:#4a6cf7;
+  transform:translateY(-1px);
+}
+
+.save-btn:active{
+  transform:scale(.95);
+}
+
+.hidden{ display:none; }
+
+.bottomNav{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  display:flex;
+  border-top:1px solid #eee;
+}
+
+.nav{
+  flex:1;
+  padding:15px;
+  border:none;
+  background:white;
+  cursor:pointer;
+}
+
+.nav.active{
+  color:#5b7cff;
+  font-weight:bold;
+}
+
+.edit{
+  background:#f39c12;
+}

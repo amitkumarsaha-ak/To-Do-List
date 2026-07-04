@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Due Manager PRO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+<header class="header">
+  <h2 id="pageTitle">ACTIVE TASKS</h2>
+</header>
+
+<ul id="todoList" class="list"></ul>
+
+<button id="fab">＋</button>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-box">
+    <h3>Add Task</h3>
+
+    <label>Task Name</label>
+    <input id="taskText" placeholder="Task name">
+
+    <label>Date</label>
+    <input id="taskDate" type="date">
+
+    <label>Time</label>
+    <input id="taskTime" type="time">
+
+    <div class="modal-actions">
+      <button id="cancel" class="btn cancel-btn">Cancel</button>
+      <button id="saveTask" class="btn save-btn">Save</button>
+    </div>
+  </div>
+</div>
+
+<div class="bottomNav">
+  <button class="nav active" data-page="active">Active</button>
+  <button class="nav" data-page="completed">Completed</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
